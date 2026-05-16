@@ -1,0 +1,9 @@
+.opencode/
+.playwright-mcp/
+npm-cache/
+node_modules/
+dist/
+.env
+server/.env
+server/node_modules/
+nul
